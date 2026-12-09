@@ -2,6 +2,7 @@
 .DS_Store
 .idea/
 *.iml
+.workbuddy/
 
 # Python
 __pycache__/
@@ -24,3 +25,4 @@ yarn-error.log*
 .env
 .env.*
 !.env.example
+!agent-service/.env
